@@ -1,0 +1,2 @@
+Welcome to the Mishal_01-131152-016_vp wiki!
+Creating a visiting card automated system which will scan the visiting card and identify the user's name and card catogery and with these details stores them in data base, then user will be able to search for card on basis of these details.
